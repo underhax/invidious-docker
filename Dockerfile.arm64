@@ -1,6 +1,6 @@
-FROM quay.io/invidious/invidious:master-arm64@sha256:c3270e280c0018b1bbbcc22633af7ce84fca5d6447fa5d15c13f63bc8e68991a AS invidious-donor
+FROM quay.io/invidious/invidious:master-arm64@sha256:b66ca312b6749c6e6095dbbf034363fcdd6f2409fb526e30c7634d7494fa0382 AS invidious-donor
 
-FROM quay.io/invidious/invidious-companion:latest@sha256:292d889ff6d4cb31970cd35ea9eea8b249dc8c1dc3c66b3ad1b9c4fd0ffb62d1 AS companion-donor
+FROM quay.io/invidious/invidious-companion:latest@sha256:1af9181595a226338ee3133cce04b34af4fd6491de12928496ec4df3067a181a AS companion-donor
 
 FROM golang:1.27.4-alpine3.24@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf AS go-builder
 
