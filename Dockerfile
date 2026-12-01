@@ -1,4 +1,4 @@
-FROM quay.io/invidious/invidious:master@sha256:40a794efbca086bba318132f8afe9c15a54cd319e7a6ab9b20bc5a323ab887d0 AS invidious-donor
+FROM quay.io/invidious/invidious:master@sha256:997c78071b4ddd6071e491b3bac44737a88b5e0ea5c62a7139038ab9e160f509 AS invidious-donor
 
 FROM quay.io/invidious/invidious-companion:latest@sha256:1af9181595a226338ee3133cce04b34af4fd6491de12928496ec4df3067a181a AS companion-donor
 
